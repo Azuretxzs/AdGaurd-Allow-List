@@ -1,0 +1,7 @@
+@@||www.googletagmanager.com^
+@@||app-measurement.com^
+@@||firebaselogging-pa.googleapis.com^
+@@||logs.ads.vungle.com^
+@@||cdp.cloud.unity3d.com^
+@@||ca.iadsdk.apple.com^
+@@||amplitude.life360.com^
